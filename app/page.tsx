@@ -591,18 +591,18 @@ export default function Home() {
               {loading.request ? "Requesting..." : "Sign & Request Randomness"}
             </button>
 
-            <button
+            {/* <button
               className="bg-yellow-600 text-white px-6 py-2 rounded hover:bg-yellow-700 disabled:opacity-50"
               onClick={refreshPendingRequests}
               disabled={loading.pendingRequests}
             >
               {loading.pendingRequests ? "Refreshing..." : "Refresh Pending Requests"}
-            </button>
+            </button> */}
           </div>
         </section>
       )}
 
-      <section className="p-4 border rounded-lg space-y-4">
+      {/* <section className="p-4 border rounded-lg space-y-4">
         <h2 className="text-lg font-semibold">4. Pending Randomness Requests</h2>
 
         <div className="text-sm text-gray-500">
@@ -654,7 +654,7 @@ export default function Home() {
             <span className="text-sm text-gray-500">Selected 1 request</span>
           )}
         </div>
-      </section>
+      </section> */}
 
       {raffleResult && (
         <section className="p-4 border rounded-lg space-y-4">
